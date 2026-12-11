@@ -2,7 +2,7 @@
 
 **Live: [gyatshorts3-debug.github.io/licky-t](https://gyatshorts3-debug.github.io/licky-t/)**
 
-The community encyclopedia page for **Licky T** (Licky_T, aka Greedy_T), the Twitch streamer known for greed, the Zoink raid controversy, secretly loving MFR, and canceling COMM Day in 2026.
+The community encyclopedia page for **Licky T** (Licky_T, aka Greedy_T), the Twitch streamer and YouTuber who is officially the most greedy streamer on Twitch, a trillionaire, known for the Zoink raid controversy, secretly loving MFR, and canceling COMM Day in 2026.
 
 ## The Licky T universe
 
